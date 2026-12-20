@@ -1,0 +1,11 @@
+# jocelynmorales-io local ignores (14b092)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+*.log
